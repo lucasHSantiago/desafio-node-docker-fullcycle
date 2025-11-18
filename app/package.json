@@ -1,0 +1,13 @@
+{
+    "name": "fullcycle-app",
+    "version": "1.0.0",
+    "description": "Full Cycle Rocks! - Node.js App",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "mysql2": "^3.6.5"
+    }
+}
